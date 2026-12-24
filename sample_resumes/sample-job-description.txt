@@ -1,0 +1,3 @@
+Seeking a junior data scientist with Python, SQL, Pandas, NumPy, machine learning,
+statistics, data visualization, Git, Docker, AWS and model evaluation. Build reproducible models,
+clean datasets, communicate insights and deliver useful analytics.
